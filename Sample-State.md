@@ -1,7 +1,7 @@
-+ {
-  - entities: {
-  --   users: {
- ---     id: {
+{
+   entities: {
+      users: {
+         id: {
             id: integer
             firstName: string
             lastName: string
