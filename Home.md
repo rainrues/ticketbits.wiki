@@ -21,5 +21,6 @@ Ticketbits an Eventbrite clone is an event management app that allows user to ho
  + Events have integrated maps
  + Logged in users can follow other users
  + Users have a private dashboard of other user's events
+ + Event creation dashboard
  + Users have a public profile of their own events
  + New Event preview page
