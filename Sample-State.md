@@ -6,10 +6,10 @@
             id: integer
             firstName: string
             lastName: string
-            ticketIds: array of integers
-            createdEventIds: array of integers
-            likedEventIds: array of integers
-            followedUserIds: array of integers
+            ticketIds: array_of_integers
+            createdEventIds: array_of_integers
+            likedEventIds: array_of_integers
+            followedUserIds: array_of_integers
          }
       }
       events: {
@@ -27,9 +27,9 @@
             about: text
             numTickets: integer
             imageUrl: string
-            authorIds: array of integers
-            attendingUserIds: array of integers
-            interestedUserIds: array of integers
+            authorIds: array_of_integers
+            attendingUserIds: array_of_integers
+            interestedUserIds: array_of_integers
          }
       }  
    }
