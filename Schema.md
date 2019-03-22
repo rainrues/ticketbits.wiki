@@ -2,7 +2,8 @@
 |column name | data type |  details |
 |:----------:|:---------:|:------:|
 | id | integer | not null |
-| username | string | not null, indexed, unique |
+| first_name | string | not null, indexed |
+| last_name | string | not null, indexed |
 | email | string | not null, indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
@@ -18,13 +19,16 @@
 |column name | data type |  details |
 |:----------:|:---------:|:------:|
 | id | integer | not null |
-| date | integer | not null, indexed |
+| start_date | integer | not null, indexed |
+| end_date | integer | |
 | title | string | not null, indexed |
-| time | integer | not null, indexed |
+| start_time | integer | not null, indexed |
+| end_time | integer | |
 | age | integer | not null, indexed |
 | price | integer | not null, indexed |
 | location | string | not null, indexed |
 | about | text |  |
+| num_tickets | integer |  |
 | image_url | string |  |
 | author_id | integer | not null, indexed, foreign key |
  + date, title, time, indexed and unique
