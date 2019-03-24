@@ -51,13 +51,6 @@
  + through association to followees events
  + follower_id and followee_id references users
 
-# Tags
-|column name | data type |  details |
-|:----------:|:---------:|:------:|
-| id | integer | not null |
-| tag | string | not null, indexed, unique |
-| event_id | integer | not null, indexed, foreign key |
-
 
 
 
