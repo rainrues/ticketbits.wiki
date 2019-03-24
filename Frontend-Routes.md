@@ -8,25 +8,25 @@ Our components are organized as follows:
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
-* /
+* **/**
   * Main
-* /login
+* **/login**
   * SessionForm
-* /signup
+* **/signup**
   * SessionForm
-* /feed
+* **/feed**
   * EventIndex
   * EventIndexItem
   * SearchComponent
-* /users/:userId
+* **/users/:userId**
   * CreatedEventIndex
   * CreatedEventIndexItem
-* /users/:userId/likedEvents
+* **/users/:userId/likedEvents**
   * LikedEventIndex
   * LikedEventIndexItem
-* /events/new
+* **/events/new**
   * EventForm
-* /events/:eventId
+* **/events/:eventId**
   * EventShow
-* /events/:eventId/edit
+* **/events/:eventId/edit**
   * EditEventForm
