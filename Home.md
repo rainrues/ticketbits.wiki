@@ -7,7 +7,7 @@ Ticketbits an Eventbrite clone is an event management app that allows user to ho
  + Users can't use certain features without logging in (following users, creating events, liking events)
 ### 3. Events (03/31/2019, 2 days)
  + Logged in users can create events
- + Users can brows events
+ + Users can browse events
  + Logged in users can edit their events
 ### 4. Registration / Tickets (04/1/2019, 1 days)
  + Can set a number of tickets for each event
