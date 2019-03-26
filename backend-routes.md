@@ -3,7 +3,7 @@
  + **GET /StaticPagesController#root**
 ## API Endpoints
 ### Users
- + **GET /api/users** - returns the user information of displayed event and for the User Search feature
+ + **GET /api/users/:id** - returns the user information
  + **POST /api/users** - sign up
 ### Session
  + **POST /api/session** - log in
