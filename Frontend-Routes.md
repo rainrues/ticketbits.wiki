@@ -14,7 +14,7 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * **/signup**
   * SessionForm
-* **/feed**
+* **/browse**
   * EventIndex
   * EventIndexItem
   * SearchComponent
