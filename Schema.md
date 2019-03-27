@@ -3,10 +3,13 @@
 |:----------:|:---------:|:------:|
 | id | integer | not null |
 | first_name | string | not null, indexed |
-| last_name | string | not null, indexed |
+| username | string | not null, indexed, unique |
 | email | string | not null, indexed, unique |
+| producer_name | string | indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
+| location_id | string | |
+| image_url | string | |
 
 # Tickets
 |column name | data type |  details |
@@ -31,6 +34,7 @@
 | about | text |  |
 | num_tickets | integer |  |
 | image_url | string |  |
+| location_id | string | |
 | author_id | integer | not null, indexed, foreign key |
  + date, title, time, indexed and unique
  + author_id references users
