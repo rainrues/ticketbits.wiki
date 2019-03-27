@@ -2,7 +2,7 @@
 |column name | data type |  details |
 |:----------:|:---------:|:------:|
 | id | integer | not null |
-| first_name | string | not null, indexed |
+| first_name | string | not null |
 | username | string | not null, indexed, unique |
 | email | string | not null, indexed, unique |
 | producer_name | string | indexed, unique |
