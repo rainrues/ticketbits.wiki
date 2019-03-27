@@ -36,9 +36,9 @@
 | num_tickets | integer |  |
 | image_url | string |  |
 | location_id | string | |
-| author_id | integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key |
  + date, title, time, indexed and unique
- + author_id references users
+ + user_id references event creator
 
 # Likes
 |column name | data type |  details |
