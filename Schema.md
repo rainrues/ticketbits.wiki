@@ -8,7 +8,7 @@
 | producer_name | string | indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
-| location_id | string | |
+| location_id | integer | |
 | image_url | string | |
 
 # Tickets
