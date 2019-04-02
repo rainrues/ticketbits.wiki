@@ -37,7 +37,7 @@
 | image_url | string |  |
 | location_id | integer | |
 | user_id | integer | not null, indexed, foreign key |
- + date, title, time, indexed and unique
+ + date, title, location, indexed and unique
  + user_id references event creator
 
 # Likes
