@@ -26,7 +26,7 @@
 | start_date | integer | not null, indexed |
 | end_date | integer | not null | 
 | title | string | not null, indexed |
-| start_time | integer | not null, indexed |
+| start_time | integer | not null |
 | end_time | integer | not null |
 | age | integer | not null, indexed |
 | low_price | integer | indexed |
