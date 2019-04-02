@@ -24,7 +24,7 @@
 |:----------:|:---------:|:------:|
 | id | integer | not null |
 | start_date | integer | not null, indexed |
-| end_date | integer | |
+| end_date | integer | not null | 
 | title | string | not null, indexed |
 | start_time | integer | not null, indexed |
 | end_time | integer | |
