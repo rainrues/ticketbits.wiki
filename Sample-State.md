@@ -20,20 +20,26 @@
          1: {
             id: 1 
             title: "birthday dance party"
-            startDate: "4/6/2019"
-            endDate: "4/7/2019"
-            startTime: "10:00pm"
-            endTime: "4:00am"
+            start_date: "April 6 2019"
+            end_date: "April 7 2019"
+            start_time: "22:00"
+            end_time: "4:00"
             age: 21
-            lowPrice: 5
-            highPrice: 20
-            location: "Founders Lab, NYC"
-            about: "A night to celebrate, dance, and bring in the new year"
-            numTickets: 100
-            imageUrl: "party_pic.jpg"
-            authorIds: [1]
-            attendingUserIds: [3, 7, 23, 5646, 324, 33, 12]
-            likerIds: [4, 5, 6, 234]
+            low_price: 5
+            price: 20
+            venue_name: "Founders Lab, NYC"
+            address: "28 Montrose st"
+            address2: ""
+            city: "Brooklyn"
+            state: "New York"
+            country: "United States of America"
+            zip: 11116
+            about: "A night to celebrate, dance, and bring in my new year"
+            num_tickets: 100
+            image_url: "party_pic.jpg"
+            user_id: [1]
+            attending_user_ids: [3, 7, 23, 5646, 324, 33, 12]
+            liker_ids: [4, 5, 6, 234]
             }
       }  
    tickets: {
