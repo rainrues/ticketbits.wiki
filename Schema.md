@@ -23,11 +23,11 @@
 |column name | data type |  details |
 |:----------:|:---------:|:------:|
 | id | integer | not null |
-| start_date | integer | not null, indexed |
-| end_date | integer | not null | 
+| start_date | date | not null, indexed |
+| end_date | date | not null | 
 | title | string | not null, indexed |
-| start_time | integer | not null |
-| end_time | integer | not null |
+| start_time | time | not null |
+| end_time | time | not null |
 | age | integer | not null, indexed |
 | low_price | integer | indexed |
 | price | integer | not null, indexed |
